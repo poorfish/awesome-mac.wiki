@@ -1,2 +1,2 @@
-1. home
+1. [home](/)
 2. test
